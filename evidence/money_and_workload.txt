@@ -1,0 +1,33 @@
+{
+ "annual_requests": 8658,
+ "bot_misroute": 0.228,
+ "model_misroute": 0.157,
+ "transfers_per_misrouted": 1.44,
+ "bot_misroute_cost_rs": 1379924,
+ "model_misroute_cost_rs": 946306,
+ "licence_rs": 320000,
+ "saving_rs": 753618,
+ "saving_if_triage_resolves_vague_rs": "not claimed"
+}
+
+True workload (final team) per month:
+final_team
+Repairs                  169.0
+Installs & Demo          106.0
+Returns & Replacement    103.0
+Product Advice            93.0
+Warranty Claims           92.0
+Billing                   88.0
+Filters & Consumables     71.0
+Name: count, dtype: float64
+
+Bot-label workload per month:
+team_label
+Repairs                  209.0
+Billing                  110.0
+Filters & Consumables     97.0
+Installs & Demo           79.0
+Product Advice            79.0
+Returns & Replacement     78.0
+Warranty Claims           69.0
+Name: count, dtype: float64

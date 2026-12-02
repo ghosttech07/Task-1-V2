@@ -1,0 +1,8 @@
+# Customer data must not be published (ops-policy section 10)
+train.csv
+test_unlabelled.csv
+resolution_log.csv
+evidence/holdout_errors.csv
+work/
+__pycache__/
+*.pyc

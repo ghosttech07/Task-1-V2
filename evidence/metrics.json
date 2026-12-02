@@ -1,0 +1,36 @@
+{
+ "chosen": "word+char",
+ "n_train": 8657,
+ "n_holdout": 2165,
+ "acc_vs_final": 0.8434180138568129,
+ "acc_vs_botlabel": 0.7792147806004619,
+ "bot_vs_final": 0.766743648960739,
+ "auto_share": 0.7782909930715936,
+ "auto_acc": 0.9756676557863502,
+ "triage_share": 0.22170900692840648,
+ "triage_acc": 0.37916666666666665,
+ "fold_accs": [
+  0.8483727810650887,
+  0.8351810790835181,
+  0.8640059127864006,
+  0.8337028824833703
+ ],
+ "per_team_recall": {
+  "Billing": 0.861,
+  "Filters & Consumables": 0.833,
+  "Installs & Demo": 0.844,
+  "Product Advice": 0.81,
+  "Repairs": 0.889,
+  "Returns & Replacement": 0.825,
+  "Warranty Claims": 0.806
+ },
+ "per_team_precision": {
+  "Billing": 0.854,
+  "Filters & Consumables": 0.792,
+  "Installs & Demo": 0.857,
+  "Product Advice": 0.812,
+  "Repairs": 0.863,
+  "Returns & Replacement": 0.864,
+  "Warranty Claims": 0.828
+ }
+}
