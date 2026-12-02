@@ -25,7 +25,7 @@ python evidence_money.py # rupee estimate + true workload by team
 4. Non-ASCII mojibake from the Zoho import is stripped; resolution timestamps are not used (Zoho ones are UTC, unconverted).
 
 ## Files
-`kestrel.py` shared code - `train.py` - `app.py` API - `static/index.html` screen - `predictions.csv` - `MEMO.md` - `SUBMISSION_ANSWERS.md` - `evidence/` metrics, confusion matrix, money, workload.
+`kestrel.py` shared code - `train.py` - `app.py` API - `static/index.html` screen - `predictions.csv` - `MEMO.md` - `VIDEO_SCRIPT.md` - `SUBMISSION_ANSWERS.md` - `evidence/` metrics, confusion matrix, money, workload.
 
 ## Known limits
 See SUBMISSION_ANSWERS.md. Short version: ~1 in 5 requests are vague ("need help with my air fryer") and no text model routes them; they are flagged, not solved.
